@@ -2,6 +2,12 @@
 
 Final project for PHYSICS 240 — Daniel Rosario and Vincent Honrubia.
 
+## Final report (December 14, 2026)
+
+The code behind the final report, "Can models predict how funny people find images?", is in [`final-report-code/`](final-report-code/). Start with its README. It lists every script, the per-image ratings of all six runs (SigLIP 2 and CLIP ridge readouts; GPT-6.1 Terra, GPT-6.2 Sol and Claude Opus 5.5, all three asked the same way) and the result files behind each table and figure. It holds no HumorDB images.
+
+The folders at the top of this repository (`src/`, `scripts/`, `outputs/`) are the first pipeline, described below: frozen encoders with ridge readouts, and the GPT API runs. `final-report-code/daniel-repo/` is the copy of this pipeline that the report's numbers come from.
+
 **Question:** Can frozen pretrained image representations predict how funny people find an image?
 
 We encode each [HumorDB](https://huggingface.co/datasets/kreimanlab/HumorDB) image with a frozen

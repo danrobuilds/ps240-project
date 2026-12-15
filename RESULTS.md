@@ -2,6 +2,8 @@
 
 Daniel Rosario and Vincent Honrubia.
 
+> These are working notes from the first pipeline (Nov 29 to Dec 12, 2026). The final report's numbers come from [`final-report-code/`](final-report-code/) (see its README), so a few values here can differ slightly from the report's.
+
 Question: can frozen pretrained image representations, read out by a ridge-regression decoder, predict the average human funniness rating of a HumorDB image?
 
 Runs completed:
